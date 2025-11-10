@@ -1,0 +1,5 @@
+{
+  "name": "AI Couple Image Generator",
+  "description": "Upload two photos and select a pose. Our AI will generate a new, realistic image of both people together in your chosen style.",
+  "requestFramePermissions": []
+}
